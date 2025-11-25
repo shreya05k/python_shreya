@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marks Predictor</title>
+    <style>
+        /* Reset default margins and padding */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f0f4f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #1e3a8a;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: #1e40af;
+        }
+
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        a {
+            display: inline-block;
+            padding: 12px 30px;
+            font-size: 1.1rem;
+            color: white;
+            background-color: #1e3a8a;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+        }
+
+        a:hover {
+            background-color: #1e40af;
+        }
+
+        #start {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            background-color: #e0e7ff;
+        }
+
+        #start div {
+            background-color: white;
+            padding: 30px 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            flex: 1 1 250px;
+            max-width: 300px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        #start div:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1e3a8a;
+            color: white;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            #start {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <h2>Predict Your Marks with Confidence</h2>
+        <p>Enter your study hours and attendance, and let our app estimate your expected performance in seconds.</p>
+        <a href="{{ '/predict' }}">Get Started</a>
+    </section>
+
+    <section id="start">
+        <div>
+            <h3>Simple Input</h3>
+            <p>Just provide your study hours and attendance—no complicated steps.</p>
+        </div>
+        <div>
+            <h3>Instant Results</h3>
+            <p>Our prediction model delivers your estimated marks instantly.</p>
+        </div>
+        <div>
+            <h3>Actionable Insights</h3>
+            <p>Discover how improving your routine can boost your expected performance.</p>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2025 Marks Predictor App. All rights reserved.
+    </footer>
+</body>
+</html>
